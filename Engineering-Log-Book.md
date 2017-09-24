@@ -17,6 +17,6 @@ Mission Matrix
 ## 9/18/2017
 
 * Google Hangouts 1st meeting
-
+* Made sure everyone could get online
 
 ## 9/24/2017
