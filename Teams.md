@@ -1,14 +1,17 @@
 2017 Team
 
-| Name | gmail | 
-| --- | --- |
+| Name | 
+| --- |
 
 
 Build Team
 
+| Name | Role | 
+| --- | --- |
 
 Coding Team
 
+| Name | Role | 
+| --- | --- |
 
 Project Team
-
